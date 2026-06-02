@@ -35,4 +35,3 @@ All visual assets used in this project are local files inside the `assets/` dire
 
 ## Author
 Created by **Adsutori** as a portfolio project.
-```
