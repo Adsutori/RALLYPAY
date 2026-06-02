@@ -9,6 +9,9 @@ This is a **fictional fintech landing page** created as part of my front-end por
 > ⚠️ **Disclaimer:** RALLYPAY is not a real company, brand, or product.  
 > This project was built for design/development showcase purposes only.
 
+## Live preview
+🔗 https://rallypay.vercel.app/
+
 ## About the project
 RALLYPAY is a single-page campaign-style website focused on bold typography, sticker-like visuals, ribbon motion, and modern editorial layout.
 
@@ -26,3 +29,10 @@ RALLYPAY is a single-page campaign-style website focused on bold typography, sti
 - Accessible FAQ accordion
 - Styled data table section
 - Reduced motion support (`prefers-reduced-motion`)
+
+## Assets
+All visual assets used in this project are local files inside the `assets/` directory.
+
+## Author
+Created by **Adsutori** as a portfolio project.
+```
