@@ -425,18 +425,24 @@ p {
 
 @media (max-width: 768px) {
   .hr2, .hs2 { display: none; } /* reduce to one side + bottom */
-  .hero-decor .ribbon { width: clamp(118px, 28vw, 210px); }
-  .hero-decor .sticker { width: clamp(46px, 13vw, 82px); }
-  .hr1 { left: 3%; top: 4%; }
-  .hs1 { left: 4%; top: auto; bottom: 10%; }
-  .hr3 { bottom: 1%; }
+  .hero-decor .ribbon { width: clamp(96px, 24vw, 160px); }
+  .hero-decor .sticker { width: clamp(54px, 14vw, 86px); }
+  .hero-decor .doodle { width: clamp(44px, 12vw, 72px); }
+  .hr1 { left: auto; right: 4%; top: 12%; }
+  .hs1 { left: 5%; top: 18%; bottom: auto; }
+  .hd1 { display: block; left: auto; right: 7%; bottom: 13%; opacity: 0.72; }
+  .hr3 { display: none; }
 }
 
 @media (max-width: 480px) {
-  .hs1 { display: none; } /* only ribbons on very small screens */
-  .hero-decor .ribbon { width: clamp(104px, 34vw, 150px); }
-  .hr1 { left: 4%; top: 4%; }
-  .hr3 { display: block; bottom: 2%; }
+  .hs1 { display: block; }
+  .hero-decor .ribbon { width: clamp(88px, 26vw, 122px); }
+  .hero-decor .sticker { width: clamp(50px, 16vw, 70px); }
+  .hero-decor .doodle { width: clamp(40px, 14vw, 62px); }
+  .hr1 { right: 5%; top: 11%; }
+  .hs1 { left: 5%; top: 17%; }
+  .hd1 { right: 6%; bottom: 15%; }
+  .hr3 { display: none; }
 }
 
 .card {
@@ -719,6 +725,7 @@ tr:hover .chip {
 
 @media (max-width: 768px) {
   .section { padding: var(--sp-7) 0; }
+  .hd1 { display: block; }
   .hero-wrap {
     --hero-lift: 32px;
     min-height: 500px;
@@ -727,7 +734,7 @@ tr:hover .chip {
 
 @media (max-width: 480px) {
   .hero { padding-top: 5.7rem; }
-  .hs1 { display: none; }
+  .hs1 { display: block; }
   .hero-wrap {
     --hero-lift: 22px;
     min-height: 460px;
